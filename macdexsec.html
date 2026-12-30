@@ -6,13 +6,13 @@
     <meta name="robots" content="index, follow">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>MacDexSec — free macOS security audit tool | BStudioB</title>
-    <meta name="description" content="Download MacDexSec for a free, local macOS security audit. Review findings, blocked checks and inventory in a private XLSX report.">
+    <meta name="description" content="Download MacDexSec for a free, local macOS security audit with signed in-app updates. Review findings and blocked checks in a private XLSX report.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="BStudioB">
     <meta property="og:title" content="MacDexSec — free macOS security audit tool">
     <meta property="og:description" content="A free local macOS security audit with a private XLSX report.">
     <meta property="og:url" content="https://bstudiob.co.uk/macdexsec.html">
-    <meta property="og:image" content="https://bstudiob.co.uk/assets/macdexsec/app-preview.png">
+    <meta property="og:image" content="https://bstudiob.co.uk/assets/macdexsec/app-preview-0.1.3.png">
     <link rel="canonical" href="https://bstudiob.co.uk/macdexsec.html">
     <link rel="icon" href="assets/brand/bsb-favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css?v=macdexsec-20261230">
@@ -34,7 +34,7 @@
             <p class="macdexsec-hero-note">Phases 1–4 run on your Mac. Phase 5 is a manual, offline checklist.</p>
           </div>
           <figure class="macdexsec-preview">
-            <img src="assets/macdexsec/app-preview.png" width="1280" height="450" alt="MacDexSec app showing the four phase choices and the button to choose a report and run an audit">
+            <img src="assets/macdexsec/app-preview-0.1.3.png" width="1280" height="560" alt="MacDexSec app showing four audit phases, a Check for updates button and an automatic update check setting">
             <figcaption>Real MacDexSec app window · report contents are not shown</figcaption>
           </figure>
         </header>
@@ -49,20 +49,20 @@
             <section class="macdexsec-download-card macdexsec-download-card-featured" aria-labelledby="macdexsec-native-title">
               <p class="macdexsec-card-label">Apple Silicon · native app</p>
               <h3 id="macdexsec-native-title">Open and audit</h3>
-              <p>No Python installation or Terminal setup. Choose the phases in the app, then save your workbook.</p>
-              <a class="button" href="downloads/MacDexSec-0.1.2-macos-arm64.dmg" download>Download Mac app</a>
-              <p class="macdexsec-download-detail">Version 0.1.2 · arm64 disk image</p>
+              <p>No Python installation or Terminal setup. Choose the phases in the app, then save your workbook. Version 0.1.3 checks for signed updates automatically and can install them in the app.</p>
+              <a class="button" href="downloads/MacDexSec-0.1.3-macos-arm64.dmg" download>Download Mac app</a>
+              <p class="macdexsec-download-detail">Version 0.1.3 · arm64 disk image</p>
               <p class="macdexsec-download-detail">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. Tested on an Apple M4 Mac running macOS 27.3; older macOS versions are unverified.</p>
-              <p class="macdexsec-hash"><strong>SHA-256</strong> <code id="macdexsec-native-sha256">5462da7d8d7f550f21843bdff2b72a90893f7793ad7f7e22f9fd90d51d04bd90</code></p>
+              <p class="macdexsec-hash"><strong>SHA-256</strong> <code id="macdexsec-native-sha256">661a1a4d2f8cab1cb0b21b5075ddb43e7fbf600ac2a5e46ad5c2fe9fc260b733</code></p>
             </section>
             <section class="macdexsec-download-card" aria-labelledby="macdexsec-source-title">
               <p class="macdexsec-card-label">Other Macs · Python source</p>
               <h3 id="macdexsec-source-title">Run from Terminal</h3>
               <p>Download the source ZIP and run the interactive CLI. It requires macOS and Python 3.9 or newer.</p>
-              <a class="button" href="downloads/MacDexSec-0.1.2.zip" download>Download Python source</a>
-              <p class="macdexsec-download-detail">Version 0.1.2 · source ZIP</p>
+              <a class="button" href="downloads/MacDexSec-0.1.3.zip" download>Download Python source</a>
+              <p class="macdexsec-download-detail">Version 0.1.3 · source ZIP</p>
               <p class="macdexsec-download-detail">The source ZIP is not a signed native app.</p>
-              <p class="macdexsec-hash"><strong>SHA-256</strong> <code id="macdexsec-sha256">49d09a974d5dc4192d5ae4253d9f10973204e48abb2b0350de9b9d6e43db1597</code></p>
+              <p class="macdexsec-hash"><strong>SHA-256</strong> <code id="macdexsec-sha256">b447ec6be11a062d3b144a06b1e80e3a0976fff6715aeb684a8b229367a90819</code></p>
             </section>
           </div>
         </section>
@@ -73,7 +73,7 @@
             <h2 id="macdexsec-how-title">How it works</h2>
           </div>
           <ol class="macdexsec-steps">
-            <li><h3>Open the tool</h3><p>For Apple Silicon, open the disk image and double-click <code>MacDexSec.app</code>. macOS may ask you to confirm opening a downloaded app that Apple has checked. For the source download, extract the ZIP and open Terminal in its MacDexSec folder.</p></li>
+            <li><h3>Open the tool</h3><p>For Apple Silicon, open the disk image, drag <code>MacDexSec.app</code> to Applications, then double-click <code>MacDexSec.app</code> there. macOS may ask you to confirm opening a downloaded app that Apple has checked. Installing it outside the disk image enables self-updates. If you have version 0.1.2, install this version once to gain the updater. For the source download, extract the ZIP and open Terminal in its MacDexSec folder.</p></li>
             <li><h3>Choose the audit</h3><p>In the app, select phases and a new workbook name, then run the audit. In the source CLI, run <code>python3 -B -m macdexsec</code>, review the proposed report path and type <code>y</code> to start.</p></li>
             <li><h3>Review the workbook</h3><p>Open the XLSX in Numbers, Excel or another reader. Review Summary, Findings, Checks and Inventory. A blocked check is not a pass.</p></li>
           </ol>
@@ -85,7 +85,7 @@
             <h2 id="macdexsec-limit-title">What an audit cannot prove</h2>
           </div>
           <p>A live-OS audit cannot prove a Mac is uncompromised. MacDexSec reports checks it could not complete; review those rows before drawing conclusions. Phase 5 requires Recovery or another trusted device and is documented in the download.</p>
-          <p>MacDexSec does not request an administrator password, upload device data, remove files or change security settings. Reports may contain private usernames, file paths and network metadata. Keep your workbook on a device you trust.</p>
+          <p>The audit does not request an administrator password, upload device data, remove files or change security settings. The native app checks BStudioB's HTTPS update feed; this sends a normal web request but no report data. You can turn automatic checks off in the app. The Python source has no self-updater. Reports may contain private usernames, file paths and network metadata. Keep your workbook on a device you trust.</p>
         </aside>
       </article>
     </main>
