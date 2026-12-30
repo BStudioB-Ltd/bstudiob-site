@@ -5,90 +5,166 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="index, follow">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <title>MacDexSec — free macOS security audit tool | BStudioB</title>
-    <meta name="description" content="Download MacDexSec for a free, local macOS security audit. Use the native app from the Dock or menu bar, then review a private XLSX report.">
+    <meta name="theme-color" content="#e4ebff">
+    <title>MacDexSec — a clearer record of your Mac | BStudioB</title>
+    <meta name="description" content="MacDexSec is a free, local macOS security audit. Inspect four phases on your Mac and review a private XLSX report with findings, checks and inventory.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="BStudioB">
-    <meta property="og:title" content="MacDexSec — free macOS security audit tool">
-    <meta property="og:description" content="A free local macOS security audit with a private XLSX report.">
+    <meta property="og:title" content="MacDexSec — a clearer record of your Mac">
+    <meta property="og:description" content="A free, read-only macOS security audit with a private workbook.">
     <meta property="og:url" content="https://bstudiob.co.uk/macdexsec.html">
     <meta property="og:image" content="https://bstudiob.co.uk/assets/macdexsec/app-preview-0.1.4.png">
     <link rel="canonical" href="https://bstudiob.co.uk/macdexsec.html">
     <link rel="icon" href="assets/brand/bsb-favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=macdexsec-20261230-014">
+    <link rel="stylesheet" href="macdexsec.css?v=identity-1">
   </head>
   <body>
-    <main>
-      <nav aria-label="Primary navigation"><a class="wordmark" href="index.html" aria-label="BStudioB home"><img src="assets/brand/bstudiob-signature-ltd.png" alt="BStudioB Ltd"></a><div class="nav-links"><a href="index.html#useful-resources">Resources</a><a href="index.html#studio-enquiry-form">Contact</a></div></nav>
-      <article class="macdexsec-page" aria-labelledby="macdexsec-title">
-        <header class="macdexsec-hero">
-          <div class="macdexsec-hero-copy">
-            <p class="eyebrow">Free macOS security audit</p>
-            <h1 id="macdexsec-title">MacDexSec</h1>
-            <p class="macdexsec-lede">See what needs a closer look on your Mac.</p>
-            <p>Run a local, read-only audit of network exposure, startup items, accounts, privacy grants and more. Get an XLSX spreadsheet with findings, checks and inventory to review privately.</p>
-            <div class="macdexsec-hero-actions">
-              <a class="button" href="#macdexsec-downloads">Get MacDexSec</a>
-              <a class="macdexsec-text-link" href="#macdexsec-how">How it works</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="product-brand" href="#top" aria-label="MacDexSec, back to top">
+          <strong>MacDexSec<span aria-hidden="true">.</span></strong>
+          <small>A BStudioB security tool</small>
+        </a>
+        <nav class="product-nav" aria-label="MacDexSec navigation">
+          <a href="#phases">The phases</a>
+          <a class="nav-report" href="#report">The report</a>
+          <a class="nav-download" href="#downloads">Download <span aria-hidden="true">↗</span></a>
+        </nav>
+        <a class="studio-link" href="index.html" aria-label="Visit BStudioB">BStudioB <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="shell hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">MACOS SECURITY / LOCAL INVENTORY <span>01—04 LIVE</span></p>
+            <h1 id="hero-title">Make sense<br>of <em>your Mac.</em></h1>
+            <p class="hero-lede">Find the details worth checking. Keep the evidence in your hands.</p>
+            <p class="hero-description">MacDexSec inspects network exposure, startup items, privacy grants, system protections and more. It writes a private XLSX workbook so you can review what was found, what was blocked and what still needs a closer look.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#downloads">Get MacDexSec <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="#phases">Explore the phases <span aria-hidden="true">↓</span></a>
             </div>
-            <p class="macdexsec-hero-note">Phases 1–4 run on your Mac. Phase 5 is a manual, offline checklist.</p>
+            <p class="hero-footnote">Free to use <span aria-hidden="true">/</span> Read-only audit <span aria-hidden="true">/</span> No account required</p>
           </div>
-          <figure class="macdexsec-preview">
-            <img src="assets/macdexsec/app-preview-0.1.4.png" width="1560" height="1364" alt="MacDexSec app showing four explained audit phases, report actions, update controls and a Dock icon setting">
-            <figcaption>Real MacDexSec app window · report contents are not shown</figcaption>
-          </figure>
-        </header>
+          <div class="hero-visual">
+            <div class="visual-topline"><span>MACDEXSEC / APPLICATION VIEW</span><span>V 0.1.4</span></div>
+            <figure class="app-frame">
+              <div class="app-window"><img src="assets/macdexsec/app-preview-0.1.4.png" width="1560" height="1364" alt="Real MacDexSec app window with four explained audit phases, report controls and a Dock setting"></div>
+              <figcaption>Real app capture. No private report contents are shown.</figcaption>
+            </figure>
+            <div class="visual-bottomline"><span>RUNS ON YOUR MAC</span><span>REPORT STAYS LOCAL</span></div>
+          </div>
+        </div>
+      </section>
 
-        <section class="macdexsec-section" id="macdexsec-downloads" aria-labelledby="macdexsec-downloads-title">
-          <div class="macdexsec-section-heading">
-            <p class="eyebrow">Choose your download</p>
-            <h2 id="macdexsec-downloads-title">Start with your Mac</h2>
-            <p>The native app is for Apple Silicon. The Python source is available for other Macs.</p>
+      <section class="signal-strip" aria-label="MacDexSec at a glance">
+        <div class="shell signal-grid">
+          <div><span class="signal-index">01 /</span><strong>Inspect locally</strong><p>Phases 1–4 run on your Mac.</p></div>
+          <div><span class="signal-index">02 /</span><strong>See the limits</strong><p>Blocked checks are shown, not hidden.</p></div>
+          <div><span class="signal-index">03 /</span><strong>Keep your record</strong><p>Findings go into your own workbook.</p></div>
+        </div>
+      </section>
+
+      <section class="phases-section" id="phases" aria-labelledby="phases-title">
+        <div class="shell">
+          <div class="section-intro">
+            <p class="eyebrow">THE AUDIT / OPEN THE RECORD</p>
+            <h2 id="phases-title">Five phases.<br><em>One clearer picture.</em></h2>
+            <p>Choose any of the four live phases in the app. Open a phase below to see what it covers. Phase 5 is a separate checklist for Recovery, external network evidence and offline inspection.</p>
           </div>
-          <div class="macdexsec-download-grid">
-            <section class="macdexsec-download-card macdexsec-download-card-featured" aria-labelledby="macdexsec-native-title">
-              <p class="macdexsec-card-label">Apple Silicon · native app</p>
-              <h3 id="macdexsec-native-title">Open and audit</h3>
-              <p>No Python installation or Terminal setup. Choose explained phases, then save your workbook. Version 0.1.4 adds an animated launch, a branded Dock icon and a menu bar shield with quick actions. Hover over a phase for more detail; keep the app in the Dock or the menu bar. Signed updates remain available in the app.</p>
-              <a class="button" href="downloads/MacDexSec-0.1.4-macos-arm64.dmg" download>Download Mac app</a>
-              <p class="macdexsec-download-detail">Version 0.1.4 · arm64 disk image</p>
-              <p class="macdexsec-download-detail">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. Tested on an Apple M4 Mac running macOS 27.3; older macOS versions are unverified.</p>
-              <p class="macdexsec-hash"><strong>SHA-256</strong> <code id="macdexsec-native-sha256">5ca38372c95ec7c191adeb358ebe0839edf2bafca694fe8fec804806160fe5a5</code></p>
+          <div class="phase-ledger">
+            <details open>
+              <summary><span class="phase-number">01</span><span class="phase-name"><strong>Exposure &amp; persistence</strong><small>Who is listening? What starts automatically?</small></span><span class="phase-kind">RUNS IN APP</span></summary>
+              <div class="phase-detail"><p>Inventories listening ports and connections, launch items, accounts, profiles and running processes. MacDexSec records the owner and path for review; an unfamiliar item is a lead, not a malware verdict.</p><span>NETWORK / STARTUP / ACCOUNTS</span></div>
+            </details>
+            <details>
+              <summary><span class="phase-number">02</span><span class="phase-name"><strong>Privacy &amp; configuration</strong><small>Which extensions and settings shape access?</small></span><span class="phase-kind">RUNS IN APP</span></summary>
+              <div class="phase-detail"><p>Inspects system extensions, DNS and proxy settings, shell startup files, browser extension locations, managed policies and privacy grants. Protected data may be blocked unless macOS grants access.</p><span>EXTENSIONS / DNS / PERMISSIONS</span></div>
+            </details>
+            <details>
+              <summary><span class="phase-number">03</span><span class="phase-name"><strong>Integrity &amp; supply chain</strong><small>Are protections on? What was installed?</small></span><span class="phase-kind">RUNS IN APP</span></summary>
+              <div class="phase-detail"><p>Checks disk protections, the firewall, authenticated root, package inventories, quarantine history and selected executable locations. Package and browser results are inventories, not full code audits.</p><span>DISK / PACKAGES / DOWNLOADS</span></div>
+            </details>
+            <details>
+              <summary><span class="phase-number">04</span><span class="phase-name"><strong>Logs &amp; forensic leads</strong><small>What do recent records and signatures show?</small></span><span class="phase-kind">RUNS IN APP</span></summary>
+              <div class="phase-detail"><p>Reviews bounded security logs, wake schedules, routes, credential permissions and binary signatures. A live macOS session can omit or misrepresent evidence, and a single process sample cannot prove malicious activity.</p><span>LOGS / ROUTES / SIGNATURES</span></div>
+            </details>
+            <details class="phase-manual">
+              <summary><span class="phase-number">05</span><span class="phase-name"><strong>Outside the running OS</strong><small>A manual checklist for a different trust boundary.</small></span><span class="phase-kind">MANUAL</span></summary>
+              <div class="phase-detail"><p>Follow the included Recovery, router and offline disk checklist from a trusted environment. MacDexSec cannot perform those checks inside the ordinary macOS session and marks Phase 5 “Not run” in the workbook.</p><span>RECOVERY / NETWORK / OFFLINE</span></div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="report-section" id="report" aria-labelledby="report-title">
+        <div class="shell report-grid">
+          <div class="report-copy">
+            <p class="eyebrow">THE OUTPUT / YOUR EVIDENCE</p>
+            <h2 id="report-title">A workbook.<br><em>Not a verdict.</em></h2>
+            <p>MacDexSec separates observations from conclusions. It records checks that completed, checks that were blocked and phases that were not run, so the gaps are as visible as the findings.</p>
+            <p>A blocked check is not a pass. Review the owning app, expected developer or organisation setup, and safe follow-up command before changing anything.</p>
+          </div>
+          <div class="workbook" aria-label="The four workbook sheets">
+            <div class="workbook-header"><span>MACDEXSEC_REPORT.XLSX</span><span>PRIVATE FILE</span></div>
+            <ol>
+              <li><span>01</span><strong>Summary</strong><small>Scope and counts</small></li>
+              <li><span>02</span><strong>Findings</strong><small>Leads for review</small></li>
+              <li><span>03</span><strong>Checks</strong><small>Verified, Blocked, Not run</small></li>
+              <li><span>04</span><strong>Inventory</strong><small>Supporting observations</small></li>
+            </ol>
+            <p>Reports may include usernames, file paths and network metadata. Store them somewhere you trust.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="downloads-section" id="downloads" aria-labelledby="downloads-title">
+        <div class="shell">
+          <div class="section-intro download-intro">
+            <p class="eyebrow">GET THE TOOL / VERSION 0.1.4</p>
+            <h2 id="downloads-title">Start with your Mac.</h2>
+            <p>Choose the native Apple Silicon app or the Python source. Both run the same read-only audit and create a private XLSX report.</p>
+          </div>
+          <div class="download-grid">
+            <section class="download-option native-option" aria-labelledby="native-title">
+              <p class="option-index">01 / APPLE SILICON</p>
+              <h3 id="native-title">Open. Choose. Audit.</h3>
+              <p>Install the signed Mac app, select phases and choose a report name. No Python installation or Terminal setup is needed. The app offers signed in-app updates and can stay in your Dock or menu bar.</p>
+              <a class="button button-lime" href="downloads/MacDexSec-0.1.4-macos-arm64.dmg" download>Download Mac app <span aria-hidden="true">↗</span></a>
+              <p class="download-version">Version 0.1.4 · arm64 disk image</p>
+              <p class="release-status">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. Tested on an Apple M4 Mac running macOS 27.3; older macOS versions are unverified.</p>
+              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-native-sha256">5ca38372c95ec7c191adeb358ebe0839edf2bafca694fe8fec804806160fe5a5</code></details>
             </section>
-            <section class="macdexsec-download-card" aria-labelledby="macdexsec-source-title">
-              <p class="macdexsec-card-label">Other Macs · Python source</p>
-              <h3 id="macdexsec-source-title">Run from Terminal</h3>
-              <p>Download the source ZIP and run the interactive CLI. It requires macOS and Python 3.9 or newer.</p>
-              <a class="button" href="downloads/MacDexSec-0.1.4.zip" download>Download Python source</a>
-              <p class="macdexsec-download-detail">Version 0.1.4 · source ZIP</p>
-              <p class="macdexsec-download-detail">The source ZIP is not a signed native app.</p>
-              <p class="macdexsec-hash"><strong>SHA-256</strong> <code id="macdexsec-sha256">bb4f116cd2685166be5c8aa103426de99c578ffba725e8bfd5040380f27216b1</code></p>
+            <section class="download-option source-option" aria-labelledby="source-title">
+              <p class="option-index">02 / PYTHON SOURCE</p>
+              <h3 id="source-title">Run from Terminal.</h3>
+              <p>For other Macs, download the source ZIP and run its interactive CLI. It requires macOS and Python 3.9 or newer. The source ZIP is not a signed native app and has no self-updater.</p>
+              <a class="button button-outline" href="downloads/MacDexSec-0.1.4.zip" download>Download Python source <span aria-hidden="true">↗</span></a>
+              <p class="download-version">Version 0.1.4 · source ZIP</p>
+              <p class="source-instructions">After extracting the ZIP, open Terminal in its MacDexSec folder and run <code>python3 -B -m macdexsec</code>. Review the proposed report path before confirming.</p>
+              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-sha256">bb4f116cd2685166be5c8aa103426de99c578ffba725e8bfd5040380f27216b1</code></details>
             </section>
           </div>
-        </section>
-
-        <section class="macdexsec-section macdexsec-how" id="macdexsec-how" aria-labelledby="macdexsec-how-title">
-          <div class="macdexsec-section-heading">
-            <p class="eyebrow">From audit to spreadsheet</p>
-            <h2 id="macdexsec-how-title">How it works</h2>
+          <div class="install-note">
+            <strong>Install the Mac app</strong>
+            <p>Open the disk image, drag <code>MacDexSec.app</code> to Applications, then double-click <code>MacDexSec.app</code> there. macOS may ask you to confirm opening an app it has checked. Installing outside the disk image enables self-updates. If you have version 0.1.2, install this version once to gain the updater.</p>
           </div>
-          <ol class="macdexsec-steps">
-            <li><h3>Open the tool</h3><p>For Apple Silicon, open the disk image, drag <code>MacDexSec.app</code> to Applications, then double-click <code>MacDexSec.app</code> there. macOS may ask you to confirm opening a downloaded app that Apple has checked. Installing it outside the disk image enables self-updates. If you have version 0.1.2, install this version once to gain the updater. For the source download, extract the ZIP and open Terminal in its MacDexSec folder.</p></li>
-            <li><h3>Choose the audit</h3><p>In the app, select phases and a new workbook name, then run the audit. In the source CLI, run <code>python3 -B -m macdexsec</code>, review the proposed report path and type <code>y</code> to start.</p></li>
-            <li><h3>Review the workbook</h3><p>Open the XLSX in Numbers, Excel or another reader. Review Summary, Findings, Checks and Inventory. A blocked check is not a pass.</p></li>
-          </ol>
-        </section>
+        </div>
+      </section>
 
-        <aside class="macdexsec-limit" aria-labelledby="macdexsec-limit-title">
+      <section class="limits-section" aria-labelledby="limits-title">
+        <div class="shell limits-grid">
+          <div><p class="eyebrow">THE BOUNDARY / CLEAR BY DESIGN</p><h2 id="limits-title">Know what the result means.</h2></div>
           <div>
-            <p class="eyebrow">Know what the result means</p>
-            <h2 id="macdexsec-limit-title">What an audit cannot prove</h2>
+            <p>A live-OS audit cannot prove a Mac is uncompromised. MacDexSec reports what it could inspect and what was blocked. Phase 5 needs Recovery or another trusted device and is documented in the download.</p>
+            <p>The audit does not request an administrator password, upload device data, remove files or change security settings. The native app contacts BStudioB’s HTTPS update feed for update checks, without sending report contents; automatic checks can be turned off.</p>
           </div>
-          <p>A live-OS audit cannot prove a Mac is uncompromised. MacDexSec reports checks it could not complete; review those rows before drawing conclusions. Phase 5 requires Recovery or another trusted device and is documented in the download.</p>
-          <p>The audit does not request an administrator password, upload device data, remove files or change security settings. The native app checks BStudioB's HTTPS update feed; this sends a normal web request but no report data. You can turn automatic checks off in the app. The Python source has no self-updater. Reports may contain private usernames, file paths and network metadata. Keep your workbook on a device you trust.</p>
-        </aside>
-      </article>
+        </div>
+      </section>
     </main>
-    <footer><p>© 2026 BStudioB Ltd. Products with purpose.</p><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></footer>
+    <footer class="site-footer"><div class="shell footer-inner"><span>MacDexSec <small>/ A BStudioB product</small></span><div><a href="index.html">BStudioB</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><p>© 2026 BStudioB Ltd.</p></div></footer>
   </body>
 </html>
