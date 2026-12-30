@@ -5,26 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="index, follow">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="theme-color" content="#e4ebff">
-    <title>MacDexSec — a clearer record of your Mac | BStudioB</title>
+    <meta name="theme-color" content="#10252d">
+    <title>MacDexSec — local macOS security research | BStudioB</title>
     <meta name="description" content="MacDexSec is a free, local macOS security audit. Inspect four phases on your Mac and review a private XLSX report with findings, checks and inventory.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="BStudioB">
-    <meta property="og:title" content="MacDexSec — a clearer record of your Mac">
+    <meta property="og:title" content="MacDexSec — local macOS security research">
     <meta property="og:description" content="A free, read-only macOS security audit with a private workbook.">
     <meta property="og:url" content="https://bstudiob.co.uk/macdexsec.html">
     <meta property="og:image" content="https://bstudiob.co.uk/assets/macdexsec/app-preview-0.1.4.png">
     <link rel="canonical" href="https://bstudiob.co.uk/macdexsec.html">
-    <link rel="icon" href="assets/brand/bsb-favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="macdexsec.css?v=identity-2">
+    <link rel="icon" href="assets/macdexsec/macdexsec-mark.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/macdexsec/fonts/SpaceGrotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="macdexsec.css?v=research-1">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
         <a class="product-brand" href="#top" aria-label="MacDexSec, back to top">
-          <strong>MacDexSec<span aria-hidden="true">.</span></strong>
-          <small>A BStudioB security tool</small>
+          <img src="assets/macdexsec/macdexsec-mark.svg" alt="" width="43" height="43">
+          <span><strong>MacDexSec<span aria-hidden="true">.</span></strong><small>SECURITY RESEARCH / MACOS</small></span>
         </a>
         <nav class="product-nav" aria-label="MacDexSec navigation">
           <a href="#phases">The phases</a>
@@ -39,9 +40,9 @@
       <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="shell hero-inner">
           <div class="hero-copy">
-            <p class="eyebrow">MACOS SECURITY / LOCAL INVENTORY <span>01—04 LIVE</span></p>
-            <h1 id="hero-title">Make sense<br>of <em>your Mac.</em></h1>
-            <p class="hero-lede">Find the details worth checking. Keep the evidence in your hands.</p>
+            <p class="eyebrow">FIELD TOOL <span>MDX / 001</span></p>
+            <h1 id="hero-title">Look closer.<br><em>Keep the evidence.</em></h1>
+            <p class="hero-lede">A local, read-only security audit for your Mac.</p>
             <p class="hero-description">MacDexSec inspects network exposure, startup items, privacy grants, system protections and more. It writes a private XLSX workbook so you can review what was found, what was blocked and what still needs a closer look.</p>
             <div class="hero-actions">
               <a class="button button-dark" href="#downloads">Get MacDexSec <span aria-hidden="true">↗</span></a>
@@ -50,12 +51,12 @@
             <p class="hero-footnote">Free to use <span aria-hidden="true">/</span> Read-only audit <span aria-hidden="true">/</span> No account required</p>
           </div>
           <div class="hero-visual">
-            <div class="visual-topline"><span>MACDEXSEC / APPLICATION VIEW</span><span>V 0.1.4</span></div>
+            <div class="visual-topline"><span>FIG 01 / LIVE APPLICATION</span><span>MACOS · V 0.1.4</span></div>
             <figure class="app-frame">
               <div class="app-window"><img src="assets/macdexsec/app-preview-0.1.4.png" width="1560" height="1364" alt="Real MacDexSec app window with four explained audit phases, report controls and a Dock setting"></div>
               <figcaption>Real app capture. No private report contents are shown.</figcaption>
             </figure>
-            <div class="visual-bottomline"><span>RUNS ON YOUR MAC</span><span>REPORT STAYS LOCAL</span></div>
+            <div class="visual-bottomline"><span>SOURCE: LOCAL MACOS SESSION</span><span>OUTPUT: PRIVATE XLSX</span></div>
           </div>
         </div>
       </section>
@@ -71,7 +72,7 @@
       <section class="phases-section" id="phases" aria-labelledby="phases-title">
         <div class="shell">
           <div class="section-intro">
-            <p class="eyebrow">THE AUDIT / OPEN THE RECORD</p>
+            <p class="eyebrow">METHOD 01 / OBSERVATION MAP</p>
             <h2 id="phases-title">Five phases.<br><em>One clearer picture.</em></h2>
             <p>Choose any of the four live phases in the app. Open a phase below to see what it covers. Phase 5 is a separate checklist for Recovery, external network evidence and offline inspection.</p>
           </div>
@@ -103,7 +104,7 @@
       <section class="report-section" id="report" aria-labelledby="report-title">
         <div class="shell report-grid">
           <div class="report-copy">
-            <p class="eyebrow">THE OUTPUT / YOUR EVIDENCE</p>
+            <p class="eyebrow">EVIDENCE 02 / THE WORKBOOK</p>
             <h2 id="report-title">A workbook.<br><em>Not a verdict.</em></h2>
             <p>MacDexSec separates observations from conclusions. It records checks that completed, checks that were blocked and phases that were not run, so the gaps are as visible as the findings.</p>
             <p>A blocked check is not a pass. Review the owning app, expected developer or organisation setup, and safe follow-up command before changing anything.</p>
@@ -124,7 +125,7 @@
       <section class="downloads-section" id="downloads" aria-labelledby="downloads-title">
         <div class="shell">
           <div class="section-intro download-intro">
-            <p class="eyebrow">GET THE TOOL / VERSION 0.1.4</p>
+            <p class="eyebrow">DISTRIBUTION 03 / VERSION 0.1.4</p>
             <h2 id="downloads-title">Start with your Mac.</h2>
             <p>Choose the native Apple Silicon app or the Python source. Both run the same read-only audit and create a private XLSX report.</p>
           </div>
@@ -157,7 +158,7 @@
 
       <section class="limits-section" aria-labelledby="limits-title">
         <div class="shell limits-grid">
-          <div><p class="eyebrow">THE BOUNDARY / CLEAR BY DESIGN</p><h2 id="limits-title">Know what the result means.</h2></div>
+          <div><p class="eyebrow">LIMITS 04 / INTERPRETATION</p><h2 id="limits-title">Know what the result means.</h2></div>
           <div>
             <p>A live-OS audit cannot prove a Mac is uncompromised. MacDexSec reports what it could inspect and what was blocked. Phase 5 needs Recovery or another trusted device and is documented in the download.</p>
             <p>The audit does not request an administrator password, upload device data, remove files or change security settings. The native app contacts BStudioB’s HTTPS update feed for update checks, without sending report contents; automatic checks can be turned off.</p>
@@ -167,7 +168,7 @@
       <section class="review-section" aria-labelledby="review-title">
         <div class="shell review-grid">
           <div>
-            <p class="eyebrow">YOUR EXPERIENCE / THE NEXT IMPROVEMENT</p>
+            <p class="eyebrow">FEEDBACK 05 / THE NEXT RELEASE</p>
             <h2 id="review-title">Used MacDexSec?<br><em>Leave a review.</em></h2>
           </div>
           <div class="review-invite">
@@ -178,6 +179,6 @@
         </div>
       </section>
     </main>
-    <footer class="site-footer"><div class="shell footer-inner"><span>MacDexSec <small>/ A BStudioB product</small></span><div><a href="index.html">BStudioB</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><p>© 2026 BStudioB Ltd.</p></div></footer>
+    <footer class="site-footer"><div class="shell footer-inner"><span><img src="assets/macdexsec/macdexsec-mark.svg" alt="" width="32" height="32"> MacDexSec <small>/ A BStudioB product</small></span><div><a href="index.html">BStudioB</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><p>© 2026 BStudioB Ltd.</p></div></footer>
   </body>
 </html>
