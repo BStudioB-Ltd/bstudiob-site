@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>MacDexSec — free macOS security audit tool | BStudioB</title>
+    <meta name="description" content="Download MacDexSec, a free local macOS security audit CLI that produces an XLSX spreadsheet of findings and blocked checks.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="BStudioB">
+    <meta property="og:title" content="MacDexSec — free macOS security audit tool">
+    <meta property="og:description" content="A free local macOS security audit CLI with a private XLSX report.">
+    <meta property="og:url" content="https://bstudiob.co.uk/macdexsec.html">
+    <link rel="canonical" href="https://bstudiob.co.uk/macdexsec.html">
+    <link rel="icon" href="assets/brand/bsb-favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css?v=resources-20261108-c">
+  </head>
+  <body>
+    <main>
+      <nav aria-label="Primary navigation"><a class="wordmark" href="index.html" aria-label="BStudioB home"><img src="assets/brand/bstudiob-signature-ltd.png" alt="BStudioB Ltd"></a><div class="nav-links"><a href="index.html#useful-resources">Resources</a><a href="index.html#studio-enquiry-form">Contact</a></div></nav>
+      <section class="macdexsec-page" aria-labelledby="macdexsec-title">
+        <p class="eyebrow">Free local macOS security inventory</p>
+        <h1 id="macdexsec-title">MacDexSec</h1>
+        <p>Inspect your Mac with a guided command-line audit and receive a spreadsheet you can review privately. MacDexSec covers network exposure, startup items, accounts, system settings, extensions, privacy grants, downloads, logs and credential permissions.</p>
+        <p>The tool runs Phase 1–4 checks locally. It does not request an administrator password, upload device data, remove files, or change security settings. Phase 5 requires Recovery or another trusted device and is documented separately.</p>
+        <a class="button" href="downloads/MacDexSec-0.1.0.zip" download>Download MacDexSec 0.1.0 ZIP</a>
+        <p><strong>Requirements:</strong> macOS and Python 3.9 or newer. This download contains Python source and a Terminal launcher; it is not a signed native Mac app.</p>
+        <p><strong>SHA-256:</strong> <code id="macdexsec-sha256">49b2f3236849a1da1933ddc72cc5b03e36a91e74dd9884313d286b9ae7034b7e</code></p>
+        <h2>Run it</h2>
+        <ol>
+          <li>Extract the ZIP and open Terminal in the MacDexSec folder.</li>
+          <li>Run <code>./MacDexSec.command</code>, or <code>python3 -B -m macdexsec</code>.</li>
+          <li>Review the proposed report path and type <code>y</code> to start.</li>
+          <li>Open the workbook in Numbers, Excel or another XLSX reader. Review the Findings, Checks and Inventory sheets. A blocked check is not a pass.</li>
+        </ol>
+        <p>Reports may contain private usernames, file paths and network metadata. Keep the workbook on a device you trust. A live-OS audit cannot prove a machine is uncompromised.</p>
+      </section>
+    </main>
+    <footer><p>© 2026 BStudioB Ltd. Products with purpose.</p><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></footer>
+  </body>
+</html>
