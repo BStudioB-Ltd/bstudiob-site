@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="title">
+  <title id="title">MacDexSec scan mark</title>
+  <rect width="80" height="80" fill="#10252d"/>
+  <g fill="none" stroke="#ef6845" stroke-width="3.5" stroke-linecap="square">
+    <path d="M12 27V12h15M53 12h15v15M68 53v15H53M27 68H12V53"/>
+  </g>
+  <path d="M22 54V28l18 17 18-17v26" fill="none" stroke="#f3f6f2" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="40" cy="45" r="4" fill="#ef6845"/>
+</svg>
