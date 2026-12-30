@@ -25,18 +25,18 @@
         <p>Inspect your Mac with a guided command-line audit and receive a spreadsheet you can review privately. MacDexSec covers network exposure, startup items, accounts, system settings, extensions, privacy grants, downloads, logs and credential permissions.</p>
         <p>The tool runs Phase 1–4 checks locally. It does not request an administrator password, upload device data, remove files, or change security settings. Phase 5 requires Recovery or another trusted device and is documented separately.</p>
         <h2>Apple Silicon download</h2>
-        <p>A native arm64 command-line tool for Apple Silicon Macs. It needs no Python installation. The executable and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A); Apple accepted the notarization submission and its ticket is stapled to the image. It was tested on an Apple M4 Mac running macOS 27.3; older macOS versions are unverified.</p>
-        <a class="button" href="downloads/MacDexSec-0.1.1-macos-arm64.dmg" download>Download MacDexSec 0.1.1 for Apple Silicon</a>
-        <p><strong>SHA-256:</strong> <code id="macdexsec-native-sha256">9ea21d78b85151f97c997b50b810ce4919cf8e280524f2bcc847ec46bf854241</code></p>
+        <p>A native arm64 app for Apple Silicon Macs. It needs no Python installation or Terminal setup. The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. It was tested on an Apple M4 Mac running macOS 27.3; older macOS versions are unverified.</p>
+        <a class="button" href="downloads/MacDexSec-0.1.2-macos-arm64.dmg" download>Download MacDexSec 0.1.2 app for Apple Silicon</a>
+        <p><strong>SHA-256:</strong> <code id="macdexsec-native-sha256">5462da7d8d7f550f21843bdff2b72a90893f7793ad7f7e22f9fd90d51d04bd90</code></p>
         <h2>Python source download</h2>
         <p>For other Macs, download the Python source version. It requires macOS and Python 3.9 or newer and includes a Terminal launcher. This source ZIP is not a signed native app.</p>
-        <a class="button" href="downloads/MacDexSec-0.1.1.zip" download>Download MacDexSec 0.1.1 Python source</a>
-        <p><strong>SHA-256:</strong> <code id="macdexsec-sha256">a7d1961afa652b437d32b412bd9bbe8c73da8af4eef663c8897156badf71f738</code></p>
+        <a class="button" href="downloads/MacDexSec-0.1.2.zip" download>Download MacDexSec 0.1.2 Python source</a>
+        <p><strong>SHA-256:</strong> <code id="macdexsec-sha256">49d09a974d5dc4192d5ae4253d9f10973204e48abb2b0350de9b9d6e43db1597</code></p>
         <h2>Run it</h2>
         <ol>
-          <li>For Apple Silicon, open the disk image, then open Terminal in its mounted MacDexSec volume. For the source download, extract the ZIP and open Terminal in its MacDexSec folder.</li>
-          <li>For the Apple Silicon download, run <code>./MacDexSec</code>. For the source download, run <code>./MacDexSec.command</code> or <code>python3 -B -m macdexsec</code>.</li>
-          <li>Review the proposed report path and type <code>y</code> to start.</li>
+          <li>For Apple Silicon, open the disk image and double-click <code>MacDexSec.app</code>. macOS may ask you to confirm opening a downloaded app that Apple has checked.</li>
+          <li>Choose the phases and a new workbook name, then start the audit. For the source download, extract the ZIP, open Terminal in its MacDexSec folder, and run <code>python3 -B -m macdexsec</code>.</li>
+          <li>In the source CLI, review the proposed report path and type <code>y</code> to start.</li>
           <li>Open the workbook in Numbers, Excel or another XLSX reader. Review the Findings, Checks and Inventory sheets. A blocked check is not a pass.</li>
         </ol>
         <p>Reports may contain private usernames, file paths and network metadata. Keep the workbook on a device you trust. A live-OS audit cannot prove a machine is uncompromised.</p>
