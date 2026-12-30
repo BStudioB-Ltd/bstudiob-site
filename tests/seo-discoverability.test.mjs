@@ -11,6 +11,7 @@ const robots = read('robots.txt');
 
 const expectedRoutes = [
   '/',
+  '/workroom/',
   '/macdexsec.html',
   '/tributary/',
   '/collections/creative/',
