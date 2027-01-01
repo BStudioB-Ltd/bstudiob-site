@@ -7,14 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MacDexSec</title>
         <sparkle:bundleIdentifier>uk.co.bstudiob.macdexsec</sparkle:bundleIdentifier>
         <item>
+            <title>0.2.4</title>
+            <pubDate>Fri, 01 Jan 2027 20:40:04 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.4 stops the optional ClamAV scan when you requested a signature update and FreshClam is missing or fails. The result is Blocked; it does not report “No match” using older definitions for that request. ClamAV remains optional and local. This update does not change the read-only system audit or upload selected files and hashes.
+]]></description>
+            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.4-macos-arm64.dmg" length="10448636" type="application/octet-stream" sparkle:edSignature="Q5zwj6zhAj9PwX6Iav51dY5cjxshd/lvCqRIvAXutAXsYdYTpbnE29MzXhGdwwOePcmxlYbgLLf48zYr6LXvAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec11-10.delta" sparkle:deltaFrom="10" length="760362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976512" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vXiIgWHFqoznW6UOJ3B8Qx7vg5bq5B0aLV9a9lTFfMVDk0fNAAESvrHlBYPRqs32Di8Xu+7JoLkiYM5ZU1cKCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.3</title>
             <pubDate>Fri, 01 Jan 2027 20:05:25 +0000</pubDate>
             <sparkle:version>10</sparkle:version>
             <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.3 can fetch a small SHA-256 checksum document from an HTTPS URL you choose and compare the exact downloaded filename. It reports unavailable and ambiguous references without claiming a match. This release also fixes discovery of ClamAV installed through normal Homebrew symlinks. The selected file and its hash stay local; the checksum document is fetched from the chosen site. A match does not prove publisher identity or that a file is safe.
-]]></description>
             <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.3-macos-arm64.dmg" length="10444354" type="application/octet-stream" sparkle:edSignature="QluxFdpFNP00g0iS2zZHB2JzgMW9Vs4aJSznASKkIP0n2ZGbvv3KNl6edmdL6wZWHux+24QB7LnPGMmRKZdrCw=="/>
         </item>
         <item>
@@ -28,52 +40,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.2-macos-arm64.dmg" length="10445000" type="application/octet-stream" sparkle:edSignature="dHcXraFI4wRk3iYxDy5KNND8mMGMAHrRRPMpTWiGYCznAJIM0sVIJC9o1btOdgA4Pl5SwC+j1BTwmjj/h/pTDQ=="/>
         </item>
-        <item>
-            <title>0.2.1</title>
-            <pubDate>Fri, 01 Jan 2027 17:15:38 +0000</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.1 replaces the bottom audit text with a severity-ranked findings list. Each issue opens a detailed view with its exact location, reason, confidence, signature context, hash when available, and safe follow-up command. Blocked checks appear separately and remain unresolved until reviewed.
-]]></description>
-            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.1-macos-arm64.dmg" length="10394748" type="application/octet-stream" sparkle:edSignature="KNZjeE0biFitnDoft+aDYO4Q6TbMEiGNDBZvNoYTgQgOc3GG2SpR1XgDCSuqIV76PalmHcGfutBDntCLpfAwCA=="/>
-        </item>
-        <item>
-            <title>0.2.0</title>
-            <pubDate>Fri, 01 Jan 2027 16:43:41 +0000</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.0-macos-arm64.dmg" length="10385503" type="application/octet-stream" sparkle:edSignature="ygTsqSgSn32m9BSshKWw89RrFISKE0U8hDzBBeqFDfs5xETbm23GuCbFasrOigaF/qGEH4a56t3snEg3+5kgCw=="/>
-        </item>
-        <item>
-            <title>0.1.5</title>
-            <pubDate>Fri, 01 Jan 2027 03:22:03 +0000</pubDate>
-            <link>https://bstudiob.co.uk/macdexsec.html</link>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.1.5-macos-arm64.dmg" length="10277751" type="application/octet-stream" sparkle:edSignature="tYm0563h/V2cWtt96Rld0ZJCFPZA7yXxyerE9LlohqlNJcsWRwN0cKE0UwwLgPuDMi0bngrn9aEAkhanWSz7BA=="/>
-        </item>
-        <item>
-            <title>0.1.4</title>
-            <pubDate>Wed, 30 Dec 2026 18:40:38 +0000</pubDate>
-            <link>https://bstudiob.co.uk/macdexsec.html</link>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.1.4-macos-arm64.dmg" length="10272294" type="application/octet-stream" sparkle:edSignature="a06FXs4s3+xgDN+giYUZLAeHKqVLnD6TG6H1TyAvF+EoOyIinvshPSOkpNq+FuDMX3bM2zoheXkFxZ3iaXmVCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec5-4.delta" sparkle:deltaFrom="4" length="927134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976512" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dyC7q9vAHLAN0M6mqyz2P7lLLkLaSczwLXyvVdSdSYhH8CNekg9xF3rq3pa1ei/Awb+id3ngdc9zJxH9HeGTAQ=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 0D2tM0HG58p5sRCnzBnpiGpRcLrcXt5TRnqlu75b5n0Kmcc4vazWGnmZfaC9CSP61lIrTY9pBVNz0RSi0W3SBQ==
-length: 6567
+edSignature: JkfPtzjIiPsQFTsnaueCr876uSCaLx1atKPWC0s2Zm9iL6VptGNiq+N8MHTzC2FQbPwi0ly8fGCMtF4Xr8HBDg==
+length: 3958
 -->
