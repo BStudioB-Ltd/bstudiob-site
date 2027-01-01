@@ -8,14 +8,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>uk.co.bstudiob.macdexsec</sparkle:bundleIdentifier>
         <item>
             <title>0.2.0</title>
-            <pubDate>Fri, 01 Jan 2027 16:20:44 +0000</pubDate>
+            <pubDate>Fri, 01 Jan 2027 16:39:06 +0000</pubDate>
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.0 explains signature failures and blocked checks, shows live check progress and findings in the app, supports private resumable signature scans, compares reports by selected phase, and labels imported Phase 5 evidence as user supplied. Reports use owner-only file permissions.
+            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.0 explains signature failures and blocked checks, shows live check progress and findings in the app, supports private resumable binary checks, compares reports by selected phase, and labels imported Phase 5 evidence as user supplied. Reports use owner-only file permissions.
 ]]></description>
-            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.0-macos-arm64.dmg" length="10384128" type="application/octet-stream" sparkle:edSignature="A1rYFhI2Xp3dkBnMy2JMYFPlFmR8ykBIgH/bmiqtH+d/mh2SnmsKMXFYWL3pzKnCCi9wTa9KtzE1lIoXauiqDw=="/>
+            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.0-macos-arm64.dmg" length="10384670" type="application/octet-stream" sparkle:edSignature="aUu2tfK/gwPwvAiAiJTlFyAgSi4+sfoe+I8kncE2bqSJvqbq9pcSoWHsGSyJcqWpUlGlnGR2g4V8G5KYQLlzBA=="/>
         </item>
         <item>
             <title>0.1.5</title>
@@ -43,6 +43,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: fM78FArwhEs0nR2yxYMk1srJW9Igzuck3ws2m1cEpoaJAFOXv78r16saYyxDtcnnPe2XkrM2ursE92g6oigxDg==
-length: 3439
+edSignature: ofZeoFElS7s1Ew8XWmYUTKXj4t7Xmn+jk7fMi0DxH6obBVroNaC8b/A5G9htANmodsbKnrZy8UhpGZcpkATSAA==
+length: 3437
 -->
