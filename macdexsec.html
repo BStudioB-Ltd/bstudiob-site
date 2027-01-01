@@ -54,7 +54,7 @@
             <div class="visual-topline"><span>FIG 01 / APP PREVIEW</span><span>MACOS · V 0.1.4 CAPTURE</span></div>
             <figure class="app-frame">
               <div class="app-window"><img src="assets/macdexsec/app-preview-0.1.4.png" width="1560" height="1364" alt="Real MacDexSec app window with four explained audit phases, report controls and a Dock setting"></div>
-              <figcaption>Previous version app capture. Version 0.1.5 adds phase-card feedback and an activity cue; no private report contents are shown.</figcaption>
+              <figcaption>Previous version app capture. Version 0.2 adds live check progress and an in-app findings view; this older capture contains no private report data.</figcaption>
             </figure>
             <div class="visual-bottomline"><span>SOURCE: LOCAL MACOS SESSION</span><span>OUTPUT: PRIVATE XLSX</span></div>
           </div>
@@ -87,11 +87,11 @@
             </details>
             <details>
               <summary><span class="phase-number">03</span><span class="phase-name"><strong>Integrity &amp; supply chain</strong><small>Are protections on? What was installed?</small></span><span class="phase-kind">RUNS IN APP</span></summary>
-              <div class="phase-detail"><p>Checks disk protections, the firewall, authenticated root, package inventories, quarantine history and selected executable locations. Package and browser results are inventories, not full code audits.</p><span>DISK / PACKAGES / DOWNLOADS</span></div>
+              <div class="phase-detail"><p>Checks disk protections, the firewall, authenticated root, package sources and install hooks, quarantine history and selected executable locations. Package and browser results are selective inventories, not full code audits.</p><span>DISK / PACKAGES / DOWNLOADS</span></div>
             </details>
             <details>
               <summary><span class="phase-number">04</span><span class="phase-name"><strong>Logs &amp; forensic leads</strong><small>What do recent records and signatures show?</small></span><span class="phase-kind">RUNS IN APP</span></summary>
-              <div class="phase-detail"><p>Reviews bounded security logs, wake schedules, routes, credential permissions and binary signatures. A live macOS session can omit or misrepresent evidence, and a single process sample cannot prove malicious activity.</p><span>LOGS / ROUTES / SIGNATURES</span></div>
+              <div class="phase-detail"><p>Reviews bounded security logs, wake schedules, routes, credential permissions and binary signatures. Signature faults name their likely cause; common Homebrew ad hoc signatures are inventory. A live macOS session can omit or misrepresent evidence.</p><span>LOGS / ROUTES / SIGNATURES</span></div>
             </details>
             <details class="phase-manual">
               <summary><span class="phase-number">05</span><span class="phase-name"><strong>Outside the running OS</strong><small>A manual checklist for a different trust boundary.</small></span><span class="phase-kind">MANUAL</span></summary>
@@ -106,7 +106,7 @@
           <div class="report-copy">
             <p class="eyebrow">EVIDENCE 02 / THE WORKBOOK</p>
             <h2 id="report-title">A workbook.<br><em>Not a verdict.</em></h2>
-            <p>MacDexSec separates observations from conclusions. It records checks that completed, checks that were blocked and phases that were not run, so the gaps are as visible as the findings.</p>
+            <p>MacDexSec separates observations from conclusions. It records checks that completed, checks that were blocked and phases that were not run, so the gaps are as visible as the findings. Version 0.2 also explains blocked checks, compares selected phases with a previous report, and labels imported Phase 5 evidence as user supplied and unverified.</p>
             <p>A blocked check is not a pass. Review the owning app, expected developer or organisation setup, and safe follow-up command before changing anything.</p>
           </div>
           <div class="workbook" aria-label="The four workbook sheets">
@@ -125,7 +125,7 @@
       <section class="downloads-section" id="downloads" aria-labelledby="downloads-title">
         <div class="shell">
           <div class="section-intro download-intro">
-            <p class="eyebrow">DISTRIBUTION 03 / VERSION 0.1.5</p>
+            <p class="eyebrow">DISTRIBUTION 03 / VERSION 0.2.0</p>
             <h2 id="downloads-title">Start with your Mac.</h2>
             <p>Choose the native Apple Silicon app or the Python source. Both run the same read-only audit and create a private XLSX report.</p>
           </div>
@@ -133,20 +133,20 @@
             <section class="download-option native-option" aria-labelledby="native-title">
               <p class="option-index">01 / APPLE SILICON</p>
               <h3 id="native-title">Open. Choose. Audit.</h3>
-              <p>Install the signed Mac app, select phases and choose a report name. No Python installation or Terminal setup is needed. The app offers signed in-app updates and can stay in your Dock or menu bar. Version 0.1.5 adds subtle phase-card motion and an activity beam while an audit runs; Reduce Motion shows static cues.</p>
-              <a class="button button-lime" href="downloads/MacDexSec-0.1.5-macos-arm64.dmg" download>Download Mac app <span aria-hidden="true">↗</span></a>
-              <p class="download-version">Version 0.1.5 · arm64 disk image</p>
-              <p class="release-status">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. Tested on an Apple M4 Mac running macOS 27.3; older macOS versions are unverified.</p>
-              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-native-sha256">f0b38d062f63260df2212e766c447ac7ec7321ea2ee119c3b11fd1d27581de81</code></details>
+              <p>Install the signed Mac app, select phases and choose a report name. No Python installation or Terminal setup is needed. The app offers signed in-app updates and can stay in your Dock or menu bar. Version 0.2 adds live check progress, an in-app findings review, resumable signature scans and safe retry guidance. Reduce Motion uses static state cues.</p>
+              <a class="button button-lime" href="downloads/MacDexSec-0.2.0-macos-arm64.dmg" download>Download Mac app <span aria-hidden="true">↗</span></a>
+              <p class="download-version">Version 0.2.0 · arm64 disk image</p>
+              <p class="release-status">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. The app passed a local GUI audit on an Apple M4 Mac running macOS 27.3. A clean-Mac first install, older macOS versions and Intel remain unverified.</p>
+              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-native-sha256">8f5b356f73fb53e5b84c06ea319c06d324beeca43f8b371bc964f540e6a51c8f</code></details>
             </section>
             <section class="download-option source-option" aria-labelledby="source-title">
               <p class="option-index">02 / PYTHON SOURCE</p>
               <h3 id="source-title">Run from Terminal.</h3>
               <p>For other Macs, download the source ZIP and run its interactive CLI. It requires macOS and Python 3.9 or newer. The source ZIP is not a signed native app and has no self-updater.</p>
-              <a class="button button-outline" href="downloads/MacDexSec-0.1.5.zip" download>Download Python source <span aria-hidden="true">↗</span></a>
-              <p class="download-version">Version 0.1.5 · source ZIP</p>
+              <a class="button button-outline" href="downloads/MacDexSec-0.2.0.zip" download>Download Python source <span aria-hidden="true">↗</span></a>
+              <p class="download-version">Version 0.2.0 · source ZIP</p>
               <p class="source-instructions">After extracting the ZIP, open Terminal in its MacDexSec folder and run <code>python3 -B -m macdexsec</code>. Review the proposed report path before confirming.</p>
-              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-sha256">9ccf69f297d8d7691f714ed3ee9c0020fe3f91cb9b0bbbc2c3e1cbf07ddd4da3</code></details>
+              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-sha256">84bbae919c2c1511149b0e18dd994aae6d682a983fd6bb6363d16472cf3b0c9e</code></details>
             </section>
           </div>
           <div class="install-note">
@@ -162,6 +162,7 @@
           <div>
             <p>A live-OS audit cannot prove a Mac is uncompromised. MacDexSec reports what it could inspect and what was blocked. Phase 5 needs Recovery or another trusted device and is documented in the download.</p>
             <p>The audit does not request an administrator password, upload device data, remove files or change security settings. The native app contacts BStudioB’s HTTPS update feed for update checks, without sending report contents; automatic checks can be turned off.</p>
+            <p>The inspection map follows documented persistence and response practices from <a href="https://attack.mitre.org/techniques/T1543/004/">MITRE ATT&amp;CK</a> and <a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final">NIST</a>. These references guide what to inspect; they do not prove detection accuracy.</p>
           </div>
         </div>
       </section>
@@ -179,6 +180,6 @@
         </div>
       </section>
     </main>
-    <footer class="site-footer"><div class="shell footer-inner"><span><img src="assets/macdexsec/macdexsec-mark.svg" alt="" width="32" height="32"> MacDexSec <small>/ A BStudioB product</small></span><div><a href="index.html">BStudioB</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><p>© 2026 BStudioB Ltd.</p></div></footer>
+    <footer class="site-footer"><div class="shell footer-inner"><span><img src="assets/macdexsec/macdexsec-mark.svg" alt="" width="32" height="32"> MacDexSec <small>/ A BStudioB product</small></span><div><a href="index.html">BStudioB</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><p>© 2027 BStudioB Ltd.</p></div></footer>
   </body>
 </html>
