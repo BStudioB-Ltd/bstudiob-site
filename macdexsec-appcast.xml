@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MacDexSec</title>
         <sparkle:bundleIdentifier>uk.co.bstudiob.macdexsec</sparkle:bundleIdentifier>
         <item>
+            <title>0.2.3</title>
+            <pubDate>Fri, 01 Jan 2027 20:05:25 +0000</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.3 can fetch a small SHA-256 checksum document from an HTTPS URL you choose and compare the exact downloaded filename. It reports unavailable and ambiguous references without claiming a match. This release also fixes discovery of ClamAV installed through normal Homebrew symlinks. The selected file and its hash stay local; the checksum document is fetched from the chosen site. A match does not prove publisher identity or that a file is safe.
+]]></description>
+            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.3-macos-arm64.dmg" length="10444354" type="application/octet-stream" sparkle:edSignature="QluxFdpFNP00g0iS2zZHB2JzgMW9Vs4aJSznASKkIP0n2ZGbvv3KNl6edmdL6wZWHux+24QB7LnPGMmRKZdrCw=="/>
+        </item>
+        <item>
             <title>0.2.2</title>
             <pubDate>Fri, 01 Jan 2027 19:23:52 +0000</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -63,6 +74,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rYpAS+xywaLfdXCfjpTwImsxHr15PMgR1rYZjtfF/MiF18SWQUWC2cpnpG8rboeReSGktIrPK4Mwk4KJ7HtqCA==
-length: 5365
+edSignature: 0D2tM0HG58p5sRCnzBnpiGpRcLrcXt5TRnqlu75b5n0Kmcc4vazWGnmZfaC9CSP61lIrTY9pBVNz0RSi0W3SBQ==
+length: 6567
 -->
