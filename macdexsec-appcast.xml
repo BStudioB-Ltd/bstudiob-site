@@ -7,14 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MacDexSec</title>
         <sparkle:bundleIdentifier>uk.co.bstudiob.macdexsec</sparkle:bundleIdentifier>
         <item>
+            <title>0.2.1</title>
+            <pubDate>Fri, 01 Jan 2027 17:15:38 +0000</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.1 replaces the bottom audit text with a severity-ranked findings list. Each issue opens a detailed view with its exact location, reason, confidence, signature context, hash when available, and safe follow-up command. Blocked checks appear separately and remain unresolved until reviewed.
+]]></description>
+            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.1-macos-arm64.dmg" length="10394748" type="application/octet-stream" sparkle:edSignature="KNZjeE0biFitnDoft+aDYO4Q6TbMEiGNDBZvNoYTgQgOc3GG2SpR1XgDCSuqIV76PalmHcGfutBDntCLpfAwCA=="/>
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Fri, 01 Jan 2027 16:43:41 +0000</pubDate>
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.0 explains signature failures and blocked checks, shows live check progress and findings in the app, supports private resumable binary checks, compares reports by selected phase, and labels imported Phase 5 evidence as user supplied. Reports use owner-only file permissions.
-]]></description>
             <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.0-macos-arm64.dmg" length="10385503" type="application/octet-stream" sparkle:edSignature="ygTsqSgSn32m9BSshKWw89RrFISKE0U8hDzBBeqFDfs5xETbm23GuCbFasrOigaF/qGEH4a56t3snEg3+5kgCw=="/>
         </item>
         <item>
@@ -43,6 +52,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: OeSwymQcSnDdpH53t3hokocEgmuyE3egzBPnSW00T0ork5bX89F4e6njteD2GZTWifk7fYA80TcWEwnZO6jWBQ==
-length: 3437
+edSignature: alIN8QIlzk4umUQE6exFz7lID3Rswc7gBUOpY3aJG4Zc1Rj9dWkEkW/J6fvOQCVV/NFxvkoTtTKxXdsYGiKMBw==
+length: 4115
 -->

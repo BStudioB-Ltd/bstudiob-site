@@ -5,21 +5,22 @@ import { readFileSync } from 'node:fs';
 
 const home = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 const page = readFileSync(new URL('../macdexsec.html', import.meta.url), 'utf8');
-const zip = readFileSync(new URL('../downloads/MacDexSec-0.2.0.zip', import.meta.url));
-const nativeImage = readFileSync(new URL('../downloads/MacDexSec-0.2.0-macos-arm64.dmg', import.meta.url));
+const zip = readFileSync(new URL('../downloads/MacDexSec-0.2.1.zip', import.meta.url));
+const nativeImage = readFileSync(new URL('../downloads/MacDexSec-0.2.1-macos-arm64.dmg', import.meta.url));
 const delta = readFileSync(new URL('../downloads/MacDexSec5-4.delta', import.meta.url));
 const feed = readFileSync(new URL('../macdexsec-appcast.xml', import.meta.url));
 
 test('MacDexSec download card and page agree on artifact and checksum', () => {
   assert.match(home, /href="macdexsec\.html"/);
-  assert.match(page, /downloads\/MacDexSec-0\.2\.0\.zip/);
+  assert.match(page, /downloads\/MacDexSec-0\.2\.1\.zip/);
   assert.match(page, /Python 3\.9/);
   assert.match(page, /source ZIP is not a signed native app/);
   assert.match(page, /blocked check is not a pass/i);
   const digest = createHash('sha256').update(zip).digest('hex');
   assert.match(page, new RegExp(digest));
   const nativeDigest = createHash('sha256').update(nativeImage).digest('hex');
-  assert.match(page, /downloads\/MacDexSec-0\.2\.0-macos-arm64\.dmg/);
+  assert.match(page, /downloads\/MacDexSec-0\.2\.1-macos-arm64\.dmg/);
+  assert.match(page, /ranks findings by severity/);
   assert.match(page, /Apple Silicon/);
   assert.match(page, /notarized by Apple/);
   assert.match(page, /stapled tickets/);
@@ -41,10 +42,10 @@ test('MacDexSec update feed and native disk image have valid Ed25519 signatures'
   assert.ok(feedSignature, 'signed feed footer missing');
   const signedLength = Number(feedSignature[2]);
   assert.ok(xml.includes('<sparkle:bundleIdentifier>uk.co.bstudiob.macdexsec</sparkle:bundleIdentifier>'));
-  assert.ok(xml.includes('<sparkle:version>7</sparkle:version>'));
+  assert.ok(xml.includes('<sparkle:version>8</sparkle:version>'));
   assert.ok(verify(null, feed.subarray(0, signedLength), publicKey, Buffer.from(feedSignature[1], 'base64')));
 
-  const archive = xml.match(/<enclosure url="https:\/\/bstudiob\.co\.uk\/downloads\/MacDexSec-0\.2\.0-macos-arm64\.dmg" length="(\d+)"[^>]*sparkle:edSignature="([A-Za-z0-9+/=]+)"/);
+  const archive = xml.match(/<enclosure url="https:\/\/bstudiob\.co\.uk\/downloads\/MacDexSec-0\.2\.1-macos-arm64\.dmg" length="(\d+)"[^>]*sparkle:edSignature="([A-Za-z0-9+/=]+)"/);
   assert.ok(archive, 'signed update archive missing');
   assert.equal(Number(archive[1]), nativeImage.length);
   assert.ok(verify(null, nativeImage, publicKey, Buffer.from(archive[2], 'base64')));
