@@ -54,7 +54,7 @@
             <div class="visual-topline"><span>FIG 01 / APP PREVIEW</span><span>MACOS · V 0.1.4 CAPTURE</span></div>
             <figure class="app-frame">
               <div class="app-window"><img src="assets/macdexsec/app-preview-0.1.4.png" width="1560" height="1364" alt="Real MacDexSec app window with four explained audit phases, report controls and a Dock setting"></div>
-              <figcaption>Previous version app capture. Version 0.2.2 adds a permissions guide, scheduled audits and local file verification; this older capture contains no private report data.</figcaption>
+              <figcaption>Previous version app capture. Version 0.2.3 adds an explicit publisher checksum URL for downloaded files; this older capture contains no private report data.</figcaption>
             </figure>
             <div class="visual-bottomline"><span>SOURCE: LOCAL MACOS SESSION</span><span>OUTPUT: PRIVATE XLSX</span></div>
           </div>
@@ -125,7 +125,7 @@
       <section class="downloads-section" id="downloads" aria-labelledby="downloads-title">
         <div class="shell">
           <div class="section-intro download-intro">
-            <p class="eyebrow">DISTRIBUTION 03 / VERSION 0.2.2</p>
+            <p class="eyebrow">DISTRIBUTION 03 / VERSION 0.2.3</p>
             <h2 id="downloads-title">Start with your Mac.</h2>
             <p>Choose the native Apple Silicon app or the Python source. Both run the same read-only audit and create a private XLSX report.</p>
           </div>
@@ -134,20 +134,20 @@
               <p class="option-index">01 / APPLE SILICON</p>
               <h3 id="native-title">Open. Choose. Audit.</h3>
               <p>Install the signed Mac app, select phases and choose a report name. No Python installation or Terminal setup is needed. On first launch, a permissions guide explains optional access you can grant in System Settings. The app checks its signed update feed on launch when automatic checks are enabled, and can stay in your Dock or menu bar. Findings are ranked by severity and open to show exact evidence. You can opt into daily or weekly audits through a macOS background item that requires your approval.</p>
-              <p>Verify a downloaded file or app locally against a SHA-256 hash supplied by its publisher. The verifier also checks app signatures. Optional ClamAV scanning requires a separately installed ClamAV; its signatures update only when you select that action. A matching hash confirms file identity against the hash you provide, not that the publisher or file is safe.</p>
-              <a class="button button-lime" href="downloads/MacDexSec-0.2.2-macos-arm64.dmg" download>Download Mac app <span aria-hidden="true">↗</span></a>
-              <p class="download-version">Version 0.2.2 · arm64 disk image</p>
-              <p class="release-status">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. The file verifier passed a local GUI check on an Apple M4 Mac running macOS 27.3. Scheduled background execution, optional ClamAV scanning, a clean-Mac first install, older macOS versions and Intel remain unverified.</p>
-              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-native-sha256">7ce800e05e7b5f9e1a8b8d6379b3fb52ee13d37f40e402df1c37d17d6366ebd2</code></details>
+              <p>Verify a downloaded file locally against a publisher SHA-256 you paste or a specific HTTPS checksum document you choose. MacDexSec fetches only that small document and checks the exact filename; it does not upload your file or hash. It also checks app signatures. Optional ClamAV scanning requires a separately installed ClamAV, and definition updates require your selection. A matching hash confirms agreement with the selected reference; it cannot prove the publisher or file is safe.</p>
+              <a class="button button-lime" href="downloads/MacDexSec-0.2.3-macos-arm64.dmg" download>Download Mac app <span aria-hidden="true">↗</span></a>
+              <p class="download-version">Version 0.2.3 · arm64 disk image</p>
+              <p class="release-status">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. A scheduled audit engine test produced a private workbook; macOS background item registration, optional ClamAV scanning, a clean-Mac first install, older macOS versions and Intel remain unverified.</p>
+              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-native-sha256">5a56924fbc95c2d1ae9c6357cb2b757d77df28e1d3095adbd85445ce39af760a</code><p><a href="downloads/MacDexSec-0.2.3-macos-arm64.dmg.sha256">Open BStudioB's checksum document</a></p></details>
             </section>
             <section class="download-option source-option" aria-labelledby="source-title">
               <p class="option-index">02 / PYTHON SOURCE</p>
               <h3 id="source-title">Run from Terminal.</h3>
               <p>For other Macs, download the source ZIP and run its interactive CLI. It requires macOS and Python 3.9 or newer. The source ZIP is not a signed native app and has no self-updater.</p>
-              <a class="button button-outline" href="downloads/MacDexSec-0.2.2.zip" download>Download Python source <span aria-hidden="true">↗</span></a>
-              <p class="download-version">Version 0.2.2 · source ZIP</p>
+              <a class="button button-outline" href="downloads/MacDexSec-0.2.3.zip" download>Download Python source <span aria-hidden="true">↗</span></a>
+              <p class="download-version">Version 0.2.3 · source ZIP</p>
               <p class="source-instructions">After extracting the ZIP, open Terminal in its MacDexSec folder and run <code>python3 -B -m macdexsec</code>. Review the proposed report path before confirming.</p>
-              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-sha256">32626e2bf055362a517617a8ea7b57eb7fd466d00879014c57df1c65b3b3ad9c</code></details>
+              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-sha256">a7b61677f70faf900b0f0e16c34eec7f3ae2d0de70c479d307e39b4f31a98549</code><p><a href="downloads/MacDexSec-0.2.3.zip.sha256">Open BStudioB's checksum document</a></p></details>
             </section>
           </div>
           <div class="install-note">
@@ -162,7 +162,7 @@
           <div><p class="eyebrow">LIMITS 04 / INTERPRETATION</p><h2 id="limits-title">Know what the result means.</h2></div>
           <div>
             <p>A live-OS audit cannot prove a Mac is uncompromised. MacDexSec reports what it could inspect and what was blocked. Phase 5 needs Recovery or another trusted device and is documented in the download.</p>
-            <p>The audit does not request an administrator password, upload device data, remove files or change security settings. The native app contacts BStudioB’s HTTPS update feed for update checks, without sending report contents; automatic checks can be turned off. The file verifier calculates hashes and scans locally; selecting a FreshClam signature update contacts ClamAV's update service.</p>
+            <p>The audit does not request an administrator password, upload device data, remove files or change security settings. The native app contacts BStudioB’s HTTPS update feed for update checks, without sending report contents; automatic checks can be turned off. The file verifier calculates hashes and scans locally. It fetches a checksum document only when you supply its URL; selecting a FreshClam signature update contacts ClamAV's update service.</p>
             <p>The inspection map follows documented persistence and response practices from <a href="https://attack.mitre.org/techniques/T1543/004/">MITRE ATT&amp;CK</a> and <a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final">NIST</a>. These references guide what to inspect; they do not prove detection accuracy.</p>
           </div>
         </div>
