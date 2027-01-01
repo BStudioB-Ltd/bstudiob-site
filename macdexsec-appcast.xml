@@ -7,14 +7,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MacDexSec</title>
         <sparkle:bundleIdentifier>uk.co.bstudiob.macdexsec</sparkle:bundleIdentifier>
         <item>
+            <title>0.2.5</title>
+            <pubDate>Fri, 01 Jan 2027 21:00:55 +0000</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.5 fixes scheduled audit registration on macOS systems where an unregistered background item reports NotFound. It attempts registration, checks the resulting status, and keeps the schedule off if registration fails. A signed app installed in Applications registered its agent, generated a due Phase 1 XLSX report through launchd, avoided a duplicate on an immediate second tick, and unregistered when switched off. ClamAV remains optional and local.
+]]></description>
+            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.5-macos-arm64.dmg" length="10448536" type="application/octet-stream" sparkle:edSignature="sGxehIQohAZfWxNi+/dFh1zp1Ue/FgZlFlNbIIhb2XHV2I6ruUSvpT9UyXv9oIlKHJ0mAhEww1oGRgbp5dGkBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec12-11.delta" sparkle:deltaFrom="11" length="745794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976512" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O3Ehje+wB2ABdf441QtwXTrVDsjywuW6RlivIHk/cqYDE38yYvDENzLoHxeiP4CLKOII7VofYesPNmxFILLYAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.4</title>
             <pubDate>Fri, 01 Jan 2027 20:40:04 +0000</pubDate>
             <sparkle:version>11</sparkle:version>
             <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.4 stops the optional ClamAV scan when you requested a signature update and FreshClam is missing or fails. The result is Blocked; it does not report “No match” using older definitions for that request. ClamAV remains optional and local. This update does not change the read-only system audit or upload selected files and hashes.
-]]></description>
             <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.4-macos-arm64.dmg" length="10448636" type="application/octet-stream" sparkle:edSignature="Q5zwj6zhAj9PwX6Iav51dY5cjxshd/lvCqRIvAXutAXsYdYTpbnE29MzXhGdwwOePcmxlYbgLLf48zYr6LXvAw=="/>
             <sparkle:deltas>
                 <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec11-10.delta" sparkle:deltaFrom="10" length="760362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976512" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vXiIgWHFqoznW6UOJ3B8Qx7vg5bq5B0aLV9a9lTFfMVDk0fNAAESvrHlBYPRqs32Di8Xu+7JoLkiYM5ZU1cKCg=="/>
@@ -29,20 +41,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.3-macos-arm64.dmg" length="10444354" type="application/octet-stream" sparkle:edSignature="QluxFdpFNP00g0iS2zZHB2JzgMW9Vs4aJSznASKkIP0n2ZGbvv3KNl6edmdL6wZWHux+24QB7LnPGMmRKZdrCw=="/>
         </item>
-        <item>
-            <title>0.2.2</title>
-            <pubDate>Fri, 01 Jan 2027 19:23:52 +0000</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.2 adds a first-launch permissions guide, an update check on each launch when automatic checks are enabled, and an optional daily or weekly local audit schedule. The schedule uses a user-approved macOS background item and private report folder. A new file verifier compares SHA-256 with a publisher hash supplied by the user, checks app signatures, and can scan with installed ClamAV signatures. FreshClam updates run only when explicitly selected. No file or hash is uploaded by the verifier.
-]]></description>
-            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.2-macos-arm64.dmg" length="10445000" type="application/octet-stream" sparkle:edSignature="dHcXraFI4wRk3iYxDy5KNND8mMGMAHrRRPMpTWiGYCznAJIM0sVIJC9o1btOdgA4Pl5SwC+j1BTwmjj/h/pTDQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: JkfPtzjIiPsQFTsnaueCr876uSCaLx1atKPWC0s2Zm9iL6VptGNiq+N8MHTzC2FQbPwi0ly8fGCMtF4Xr8HBDg==
-length: 3958
+edSignature: M2/ZuqKOqa4ZC2CbEkyF6naAqQUlhzTjnjmyDrs3BeFcTv2B12BknUfr+f4PGr+OvvS4jPiZ4FF1p3LnG042Ag==
+length: 3924
 -->
