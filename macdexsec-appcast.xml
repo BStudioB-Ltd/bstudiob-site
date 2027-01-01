@@ -8,14 +8,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>uk.co.bstudiob.macdexsec</sparkle:bundleIdentifier>
         <item>
             <title>0.2.0</title>
-            <pubDate>Fri, 01 Jan 2027 16:39:06 +0000</pubDate>
+            <pubDate>Fri, 01 Jan 2027 16:43:41 +0000</pubDate>
             <sparkle:version>7</sparkle:version>
             <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.0 explains signature failures and blocked checks, shows live check progress and findings in the app, supports private resumable binary checks, compares reports by selected phase, and labels imported Phase 5 evidence as user supplied. Reports use owner-only file permissions.
 ]]></description>
-            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.0-macos-arm64.dmg" length="10384670" type="application/octet-stream" sparkle:edSignature="aUu2tfK/gwPwvAiAiJTlFyAgSi4+sfoe+I8kncE2bqSJvqbq9pcSoWHsGSyJcqWpUlGlnGR2g4V8G5KYQLlzBA=="/>
+            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.0-macos-arm64.dmg" length="10385503" type="application/octet-stream" sparkle:edSignature="ygTsqSgSn32m9BSshKWw89RrFISKE0U8hDzBBeqFDfs5xETbm23GuCbFasrOigaF/qGEH4a56t3snEg3+5kgCw=="/>
         </item>
         <item>
             <title>0.1.5</title>
@@ -43,6 +43,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ofZeoFElS7s1Ew8XWmYUTKXj4t7Xmn+jk7fMi0DxH6obBVroNaC8b/A5G9htANmodsbKnrZy8UhpGZcpkATSAA==
+edSignature: OeSwymQcSnDdpH53t3hokocEgmuyE3egzBPnSW00T0ork5bX89F4e6njteD2GZTWifk7fYA80TcWEwnZO6jWBQ==
 length: 3437
 -->
