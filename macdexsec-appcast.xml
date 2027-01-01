@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MacDexSec</title>
         <sparkle:bundleIdentifier>uk.co.bstudiob.macdexsec</sparkle:bundleIdentifier>
         <item>
+            <title>0.2.2</title>
+            <pubDate>Fri, 01 Jan 2027 19:23:52 +0000</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.1</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[MacDexSec 0.2.2 adds a first-launch permissions guide, an update check on each launch when automatic checks are enabled, and an optional daily or weekly local audit schedule. The schedule uses a user-approved macOS background item and private report folder. A new file verifier compares SHA-256 with a publisher hash supplied by the user, checks app signatures, and can scan with installed ClamAV signatures. FreshClam updates run only when explicitly selected. No file or hash is uploaded by the verifier.
+]]></description>
+            <enclosure url="https://bstudiob.co.uk/downloads/MacDexSec-0.2.2-macos-arm64.dmg" length="10445000" type="application/octet-stream" sparkle:edSignature="dHcXraFI4wRk3iYxDy5KNND8mMGMAHrRRPMpTWiGYCznAJIM0sVIJC9o1btOdgA4Pl5SwC+j1BTwmjj/h/pTDQ=="/>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Fri, 01 Jan 2027 17:15:38 +0000</pubDate>
             <sparkle:version>8</sparkle:version>
@@ -52,6 +63,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: alIN8QIlzk4umUQE6exFz7lID3Rswc7gBUOpY3aJG4Zc1Rj9dWkEkW/J6fvOQCVV/NFxvkoTtTKxXdsYGiKMBw==
-length: 4115
+edSignature: rYpAS+xywaLfdXCfjpTwImsxHr15PMgR1rYZjtfF/MiF18SWQUWC2cpnpG8rboeReSGktIrPK4Mwk4KJ7HtqCA==
+length: 5365
 -->
