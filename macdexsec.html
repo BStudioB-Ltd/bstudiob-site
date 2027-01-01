@@ -125,7 +125,7 @@
       <section class="downloads-section" id="downloads" aria-labelledby="downloads-title">
         <div class="shell">
           <div class="section-intro download-intro">
-            <p class="eyebrow">DISTRIBUTION 04 / VERSION 0.2.4</p>
+            <p class="eyebrow">DISTRIBUTION 05 / VERSION 0.2.5</p>
             <h2 id="downloads-title">Start with your Mac.</h2>
             <p>Choose the native Apple Silicon app or the Python source. Both run the same read-only audit and create a private XLSX report.</p>
           </div>
@@ -135,20 +135,20 @@
               <h3 id="native-title">Open. Choose. Audit.</h3>
               <p>Install the signed Mac app, select phases and choose a report name. No Python installation or Terminal setup is needed. On first launch, a permissions guide explains optional access you can grant in System Settings. The app checks its signed update feed on launch when automatic checks are enabled, and can stay in your Dock or menu bar. Findings are ranked by severity and open to show exact evidence. You can opt into daily or weekly audits through a macOS background item that requires your approval.</p>
               <p>Verify a downloaded file locally against a publisher SHA-256 you paste or a specific HTTPS checksum document you choose. MacDexSec fetches only that small document and checks the exact filename; it does not upload your file or hash. It also checks app signatures. Optional ClamAV scanning requires a separately installed ClamAV, and definition updates require your selection. A matching hash confirms agreement with the selected reference; it cannot prove the publisher or file is safe.</p>
-              <a class="button button-lime" href="downloads/MacDexSec-0.2.4-macos-arm64.dmg" download>Download Mac app <span aria-hidden="true">↗</span></a>
-              <p class="download-version">Version 0.2.4 · arm64 disk image</p>
-              <p class="release-status">If you request fresh ClamAV signatures, a missing or failed update now blocks the scan instead of showing a misleading “No match” from older definitions.</p>
-              <p class="release-status">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. A scheduled audit engine test produced a private workbook; macOS background item registration, optional ClamAV scanning, a clean-Mac first install, older macOS versions and Intel remain unverified.</p>
-              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-native-sha256">2fe88231c0ed0e98a86f322fed5edbce044b59459d7a6fa867e6fead182d2907</code><p><a href="downloads/MacDexSec-0.2.4-macos-arm64.dmg.sha256">Open BStudioB's checksum document</a></p></details>
+              <a class="button button-lime" href="downloads/MacDexSec-0.2.5-macos-arm64.dmg" download>Download Mac app <span aria-hidden="true">↗</span></a>
+              <p class="download-version">Version 0.2.5 · arm64 disk image</p>
+              <p class="release-status">This release fixes a macOS registration state that prevented scheduled audits from starting. If you request fresh ClamAV signatures, a missing or failed update blocks the scan rather than showing “No match” from older definitions.</p>
+              <p class="release-status">The app and disk image are signed by BStudioB LTD (Team ID 9TMK5UFP6A), notarized by Apple, and have stapled tickets. On macOS 27.3, the background item registered, created a due Phase 1 workbook, skipped an immediate repeat, and unregistered when turned off. Optional ClamAV scanning, a clean-Mac first install, older macOS versions and Intel remain unverified.</p>
+              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-native-sha256">3a308bd492eaa238ff61f45e4c7d29f5f2ab0a2f08ff7075a7228442fdc4cf71</code><p><a href="downloads/MacDexSec-0.2.5-macos-arm64.dmg.sha256">Open BStudioB's checksum document</a></p></details>
             </section>
             <section class="download-option source-option" aria-labelledby="source-title">
               <p class="option-index">02 / PYTHON SOURCE</p>
               <h3 id="source-title">Run from Terminal.</h3>
               <p>For other Macs, download the source ZIP and run its interactive CLI. It requires macOS and Python 3.9 or newer. The source ZIP is not a signed native app and has no self-updater.</p>
-              <a class="button button-outline" href="downloads/MacDexSec-0.2.4.zip" download>Download Python source <span aria-hidden="true">↗</span></a>
-              <p class="download-version">Version 0.2.4 · source ZIP</p>
+              <a class="button button-outline" href="downloads/MacDexSec-0.2.5.zip" download>Download Python source <span aria-hidden="true">↗</span></a>
+              <p class="download-version">Version 0.2.5 · source ZIP</p>
               <p class="source-instructions">After extracting the ZIP, open Terminal in its MacDexSec folder and run <code>python3 -B -m macdexsec</code>. Review the proposed report path before confirming.</p>
-              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-sha256">1a9726f462168409b1400e2bc0c6bae4f22b76f3cd1cff75144bf482b6272f22</code><p><a href="downloads/MacDexSec-0.2.4.zip.sha256">Open BStudioB's checksum document</a></p></details>
+              <details class="hash-detail"><summary>Verify this download <span aria-hidden="true">+</span></summary><p>SHA-256</p><code id="macdexsec-sha256">200ac80a5b772d748b992d7655f284a280b091607a248aeb1a4792ca55ea3739</code><p><a href="downloads/MacDexSec-0.2.5.zip.sha256">Open BStudioB's checksum document</a></p></details>
             </section>
           </div>
           <div class="install-note">
